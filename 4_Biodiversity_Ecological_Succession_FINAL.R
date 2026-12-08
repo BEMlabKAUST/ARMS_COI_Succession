@@ -1,5 +1,5 @@
 
-## C1P1 - biodiversity and ecological succession ####
+## biodiversity and ecological succession ####
 
 source("00_setup_paths_packages_FINAL.R")
 source("01_Common_ARMS_Ecology_FINAL.R")
@@ -304,8 +304,7 @@ n_perm_disp <- 999
 
 # Marginal tests with permutation of residuals under a reduced model
 # (unbalanced design). Interaction from the full model, main effects
-# from the additive model. Hellinger distance is Euclidean, so no square
-# root or Lingoes correction is applied.
+# from the additive model.
 permanova_f <- function(d, md) {
   fit_full <- dbrda(d ~ stage_f * habitat_f, data = md)
   fit_main <- dbrda(d ~ stage_f + habitat_f, data = md)

@@ -12,7 +12,7 @@ The analyses start from the final phyloseq object (MOTU table, taxonomy and samp
 
 | File | Description |
 |---|---|
-| `output/ps_arms_final_noTCLD.rds` | Final phyloseq object: 14,616 MOTUs, taxonomy and metadata for the 71 samples analysed |
+| `output/ps_arms_final_noTCLD.rds` | Final phyloseq object: 14,616 MOTUs, taxonomy and metadata for the 71 samples (one low-depth sessile sample is excluded in Script 3) |
 | `data/benthic_composition/` | CPCe benthic cover files for the three habitats (Script 2) |
 | `img/` | Habitat and taxon icons used in the figures |
 
@@ -24,7 +24,7 @@ Run all scripts from the repository root. Scripts 00 and 01 are sourced by the o
 |---|---|
 | `00_setup_paths_packages_FINAL.R` | Packages and output folders |
 | `01_Common_ARMS_Ecology_FINAL.R` | Shared labels, colours and plot theme |
-| `2_Benthic_Composition_FINAL.R` | Benthic cover, nMDS, PERMANOVA and dispersion among habitats (Table S2, Figure S1) |
+| `2_Benthic_Composition_FINAL.R` | Benthic cover, nMDS, PERMANOVA and dispersion among habitats (Tables S1 and S2, Figure S1) |
 | `3_Rarefaction_FINAL.R` | Rarefaction curves and rarefied objects per fraction (Figure S2) |
 | `4_Biodiversity_Ecological_Succession_FINAL.R` | PCoA, PERMANOVA, multivariate dispersion and MOTU richness tests (Figures 2 and 3, Tables S3, S4 and S7) |
 | `5_beta_diversity_JC_20260427_FINAL.R` | Beta-diversity partitioning, LCBD, taxonomic composition, shared and habitat-exclusive MOTUs and indicator species (Figures 4 to 7, Figures S3 and S4) |

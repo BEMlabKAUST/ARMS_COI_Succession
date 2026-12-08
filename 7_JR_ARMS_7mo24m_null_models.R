@@ -1,4 +1,4 @@
-## C1P1 - Raup-Crick null models and centroid distances ####
+## Raup-Crick null models and centroid distances ####
 
 library(vegan)
 library(permute)
@@ -198,8 +198,6 @@ null_temporal_mat <- null_temporal |>
 
 null_temporal_mat$mc
 
-# dispersion of the RC distances
-
 # temporal summary
 summary_temporal <- null_temporal_mat |>
   mutate(mds = map(md, summary)) |>
@@ -289,8 +287,6 @@ null_broad_mat <- null_broad |>
     cs = map(md, ~summary(.x) |> pluck("CS")),
     mc = pmap(list(d = rc_sub, meta = meta_sub, stat = stat_f, perm = pscheme), \(d, meta, stat, perm) mc_test(d, meta, stat = stat, control = perm, seed = seed))
   )
-
-# exploratory: variance in stage shifts among habitats, not B - W or a conditional interaction test
 
 # broad summary
 summary_broad <- null_broad_mat |>

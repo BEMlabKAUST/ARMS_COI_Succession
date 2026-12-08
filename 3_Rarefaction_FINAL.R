@@ -43,7 +43,7 @@ stopifnot(outlier_id %in% sample_names(ps_frac_list$SES))
 sample_sums(ps_frac_list$SES)[outlier_id]
 summary(sample_sums(ps_frac_list$SES))
 
-# Exclude the low-depth sessile sample used in the manuscript
+# exclude the low-depth sessile sample (see Methods)
 ps_frac_list$SES <- prune_samples(
   base::setdiff(sample_names(ps_frac_list$SES), outlier_id),
   ps_frac_list$SES

@@ -1,5 +1,5 @@
 
-## C1P1 - beta diversity and community composition ####
+## beta diversity and community composition ####
 
 library(betapart)
 library(ade4)
@@ -303,7 +303,6 @@ beta_ternary_summary <- beta_ternary_dat %>%
 
 beta_ternary_summary
 
-# pairwise comparisons share samples.
 dir.create(file.path(plots_dir, "Support_Documents"), recursive = TRUE, showWarnings = FALSE)
 
 readr::write_excel_csv(

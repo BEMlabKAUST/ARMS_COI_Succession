@@ -1,4 +1,4 @@
-## C1P1 - null model and centroid tables ####
+## null model and centroid tables ####
 
 source("00_setup_paths_packages_FINAL.R")
 
